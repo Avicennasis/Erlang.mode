@@ -23,7 +23,7 @@ cd ~/Library/Application\ Support/Coda\ 2/Modes
 git clone https://github.com/Cargo/Erlang.mode
 ```
 
-Updating to the latest version `Erlang.mode` can then be as simple as the following (don't forget to restart Coda 2 afterwards):
+Updating to the latest version of `Erlang.mode` can then be as simple as the following (don't forget to restart Coda 2 afterwards):
 
 ```bash
 cd ~/Library/Application\ Support/Coda\ 2/Modes/Erlang.mode
